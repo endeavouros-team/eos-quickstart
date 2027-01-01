@@ -1,5 +1,3 @@
-# EndeavourOS Quickstart Installer
-
-[![Maintenance](https://img.shields.io/maintenance/yes/2026.svg)]()
+# EndeavourOS Quickstart Installer [![Maintenance](https://img.shields.io/maintenance/yes/2027.svg)]()
 
 This is a simple tool to help an end-user get started by providing an easy way to install an application from a set of curated applications configured by default.
